@@ -2,21 +2,21 @@
   "validator": "Validatrium",
   "network": "polygon mainnet",
   "bor": {
-    "block": 98416768,
-    "url": "https://snap.validatrium.com/polygon/bor_98416768_backup_20261203.tar.zst",
-    "checksum_url": "https://snap.validatrium.com/polygon/bor_98416768_backup_20261203.tar.zst.sha256",
-    "size": "4.62TiB",
-    "size_bytes": 5084157092677,
+    "block": 98819955,
+    "url": "https://snap.validatrium.com/polygon/bor_98819955_backup_20261210.tar.zst",
+    "checksum_url": "https://snap.validatrium.com/polygon/bor_98819955_backup_20261210.tar.zst.sha256",
+    "size": "4.64TiB",
+    "size_bytes": 5104462856151,
     "compression": "tar.zst",
-    "updated_at": "2026-12-04T05:20:57Z"
+    "updated_at": "2026-12-11T05:10:46Z"
   },
   "heimdall": {
-    "block": 59350577,
-    "url": "https://snap.validatrium.com/polygon/heimdall_59350577_backup_20261203.tar.zst",
-    "checksum_url": "https://snap.validatrium.com/polygon/heimdall_59350577_backup_20261203.tar.zst.sha256",
-    "size": "149.39GiB",
-    "size_bytes": 160410471732,
+    "block": 59892469,
+    "url": "https://snap.validatrium.com/polygon/heimdall_59892469_backup_20261210.tar.zst",
+    "checksum_url": "https://snap.validatrium.com/polygon/heimdall_59892469_backup_20261210.tar.zst.sha256",
+    "size": "148.78GiB",
+    "size_bytes": 159751301294,
     "compression": "tar.zst",
-    "updated_at": "2026-12-04T05:20:57Z"
+    "updated_at": "2026-12-11T05:10:46Z"
   }
 }
